@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Start Navbar -->
+    <nav class="navbar md:navbar-expand bg-1">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">Portfolio</a>
+
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Portfolio
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="#">Front-End</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Back-End</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Mobile App</a>
+              <a class="menu-item" href="#">Mobile App</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Team
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="#">Front-End</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Back-End</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Mobile App</a>
+              <a class="menu-item" href="#">Mobile App</a>
+            </div>
+          </li>
+          
+        </ul>
+        <form class="hstack gap-2" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
+            <button type="button" class="btn-outline theme-success">Login</button>
+            <button type="button" class="btn-solid theme-danger" data-bs-toggle="dialog" data-bs-target="#mahmoud">Register</button>
+
+        </form>
+      </div>
+    </dialog>
+  </div>
+</nav>
+    <!-- End Navbar -->
+
+
+    <!-- Start Slider -->
+     <div id="carouselStackedBottom" class="carousel slide">
+  <div class="carousel-inner rounded-5">
+
+    <div class="carousel-item active">
+      <video src="videos/v1.mp4" muted autoplay loop class="d-block w-100"></video>
+    </div>
+
+    <div class="carousel-item">
+      <video src="videos/v2.mp4" muted autoplay loop class="d-block w-100"></video>
+    </div>
+
+    <div class="carousel-item">
+      <video src="videos/v3.mp4" muted autoplay loop class="d-block w-100"></video>
+    </div>
+
+     <div class="carousel-item">
+      <video src="videos/v2.mp4" muted autoplay loop class="d-block w-100"></video>
+    </div>
+
+  </div>
+
+  <div>
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev">
+      <span class="carousel-icon-prev" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next">
+      <span class="carousel-icon-next" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+</div>
+    <!-- End Slider -->
+
+    <!-- Start Team Work -->
+    <div class="container">
+        <h1 class="text-center p-10">Team Work</h1>
+        <div class="row d-flex justify-content-between">
+    <section class="card lg:col-3 md:col-4 sm:col-6 xs:col-12" style="max-width: 320px">
+  <img src="images/cover1.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Ahmed</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-danger">Go somewhere</a>
+  </div>
+</section>
+
+<section class="card lg:col-3 md:col-4 sm:col-6 xs:col-12" style="max-width: 320px">
+  <img src="images/cover1.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Ahmed</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-danger">Go somewhere</a>
+  </div>
+</section>
+
+<section class="card lg:col-3 md:col-4 sm:col-6 xs:col-12" style="max-width: 320px">
+  <img src="images/cover1.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Ahmed</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn-solid theme-danger">Go somewhere</a>
+  </div>
+</section>
+</div>
+    </div>
+    </div>
+    <!-- End Team Work -->
+
+
+    <!-- FAQ Section -->
+     <div class="container">
+        <div class="accordion" style="margin-top:30px ;">
+  <details class="accordion-item" name="accordionExample" open>
+    <summary class="accordion-header">
+      how Are U?
+      <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+    </summary>
+    <div class="accordion-body">
+      <strong>This is the first item’s accordion body.</strong> It is shown by default because the <code>open</code> attribute is present. The native <code>&lt;details&gt;</code> element handles all the show/hide logic without any JavaScript. You can put any HTML content within the <code>.accordion-body</code>.
+    </div>
+  </details>
+  <details class="accordion-item" name="accordionExample">
+    <summary class="accordion-header">
+      Accordion Item #2
+      <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+    </summary>
+    <div class="accordion-body">
+      <strong>This is the second item’s accordion body.</strong> The <code>name</code> attribute groups this with other accordion items. When you open this item, any other open item in the same group will close automatically.
+    </div>
+  </details>
+  <details class="accordion-item" name="accordionExample">
+    <summary class="accordion-header">
+      Accordion Item #3
+      <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+    </summary>
+    <div class="accordion-body">
+      <strong>This is the third item’s accordion body.</strong> This exclusive accordion behavior is built into the browser—no Bootstrap JavaScript required. Just use matching <code>name</code> attributes on your <code>&lt;details&gt;</code> elements.
+    </div>
+  </details>
+</div>
+     </div>
+    <!-- FAQ Section -->
+
+
+    <div style="margin:50px 0;" class="row">
+        <h1 style="background-color: red;" class="lg:col-3 md:col-4 sm:col-6 xs:col-12">item1</h1>
+        <h1 style="background-color: green;" class="lg:col-3 md:col-4 sm:col-6 xs:col-12">item2</h1>
+        <h1 style="background-color: blueviolet;" class="lg:col-3 md:col-4 sm:col-6 xs:col-12">item3</h1>
+        <h1 style="background-color: yellow;" class="lg:col-3 md:col-4 sm:col-6 xs:col-12">item4</h1>
+    </div>
+
+    
+    
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
+
+<dialog class="dialog" id="mahmoud" aria-labelledby="exampleDialogLabel">
+  <div class="dialog-header">
+    <h1 class="dialog-title" id="exampleDialogLabel">سجل معنا</h1>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+  </div>
+
+  <div class="dialog-body">
+    <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We’ll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+</form>
+  </div>
+
+  <div class="dialog-footer">
+    <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
+    <button type="button" class="btn-solid theme-primary">Save changes</button>
+  </div>
+
+</dialog>
